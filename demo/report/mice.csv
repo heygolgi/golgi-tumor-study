@@ -1,0 +1,13 @@
+mouse,group,genotype,treatment,timepoint,tumours,total_area_mm2,Ki-67 mean,pERK mean
+KP-01,KP,"Kras G12D; Trp53 fl/fl",AdCre,16 weeks,18,1.1164,16.9583,74.9233
+KP-02,KP,"Kras G12D; Trp53 fl/fl",AdCre,16 weeks,16,0.9706,22.9006,74.895
+KP-03,KP,"Kras G12D; Trp53 fl/fl",AdCre,16 weeks,18,0.9268,15.5078,77.3017
+KP-04,KP,"Kras G12D; Trp53 fl/fl",AdCre,16 weeks,20,0.9281,16.865,75.7935
+KP-05,KP,"Kras G12D; Trp53 fl/fl",AdCre,16 weeks,15,1.3302,18.866,73.338
+KP-06,KP,"Kras G12D; Trp53 fl/fl",AdCre,16 weeks,12,0.6003,18.38,75.5408
+KPCic-01,KPCic,"Kras G12D; Trp53 fl/fl; Cic fl/fl",AdCre,16 weeks,15,0.9106,14.564,58.8253
+KPCic-02,KPCic,"Kras G12D; Trp53 fl/fl; Cic fl/fl",AdCre,16 weeks,10,0.4163,13.881,54.786
+KPCic-03,KPCic,"Kras G12D; Trp53 fl/fl; Cic fl/fl",AdCre,16 weeks,19,0.8582,21.4632,49.3574
+KPCic-04,KPCic,"Kras G12D; Trp53 fl/fl; Cic fl/fl",AdCre,16 weeks,17,0.5442,24.9529,51.7456
+KPCic-05,KPCic,"Kras G12D; Trp53 fl/fl; Cic fl/fl",AdCre,16 weeks,19,1.0033,18.2811,46.6374
+KPCic-06,KPCic,"Kras G12D; Trp53 fl/fl; Cic fl/fl",AdCre,16 weeks,14,0.5337,17.63,52.8407

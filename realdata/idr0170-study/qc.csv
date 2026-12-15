@@ -1,0 +1,106 @@
+image,mouse,treatment,tma,tissue,cells,cells_per_mm2,dna_p99,weak_dna,low_density
+RP-TMA-3_ROI01_multichannel,OIRP-48,Chemo,RP-TMA-3,lung tumor,2914,9400,4.28,True,False
+RP-TMA-3_ROI02_multichannel,OIRP-48,Chemo,RP-TMA-3,lung tumor,3023,15672,5.06,False,False
+RP-TMA-3_ROI03_multichannel,RP-1601,Chemo,RP-TMA-3,lung tumor border,3051,8185,6.21,False,False
+RP-TMA-3_ROI04_multichannel,RP-1601,Chemo,RP-TMA-3,lung tumor border,5883,13696,4.11,True,False
+RP-TMA-3_ROI05_multichannel,OIRP-54,Chemo + PD-1,RP-TMA-3,lung tumor border,2679,5906,8.02,False,False
+RP-TMA-3_ROI06_multichannel,RP-1572,Chemo,RP-TMA-3,lung tumor border,3984,9787,5.84,False,False
+RP-TMA-3_ROI07_multichannel,RP-1572,Chemo,RP-TMA-3,lung tumor,5669,13991,5.63,False,False
+RP-TMA-3_ROI08_multichannel,RP-1634,Chemo,RP-TMA-3,lung tumor border,3383,8685,3.91,True,False
+RP-TMA-3_ROI09_multichannel,RP-1634,Chemo,RP-TMA-3,lung tumor,6859,16866,6.38,False,False
+RP-TMA-3_ROI10_multichannel,RP-1637,Chemo,RP-TMA-3,lung tumor border,5873,12086,5.86,False,False
+RP-TMA-3_ROI11_multichannel,RP-1637,Chemo,RP-TMA-3,lung tumor,6691,16580,6.58,False,False
+RP-TMA-3_ROI12_multichannel,RP-1566,Chemo,RP-TMA-3,lung tumor,6802,16280,7.34,False,False
+RP-TMA-3_ROI13_multichannel,RP-1639,Chemo,RP-TMA-3,lung tumor,5998,14487,5.18,False,False
+RP-TMA-3_ROI14_multichannel,RP-1637,Chemo,RP-TMA-3,lung tumor border,2812,5527,3.15,True,False
+RP-TMA-3_ROI15_multichannel,RP-1637,Chemo,RP-TMA-3,lung tumor,6947,16655,6.16,False,False
+RP-TMA-3_ROI18_multichannel,RP-1642,Trio,RP-TMA-3,lung tumor border,3861,8751,7.29,False,False
+RP-TMA-3_ROI19_multichannel,RP-1642,Trio,RP-TMA-3,lung tumor,6625,16772,9.62,False,False
+RP-TMA-3_ROI20_multichannel,OIRP-72,Trio,RP-TMA-3,lung tumor border,2788,11463,4.38,True,False
+RP-TMA-3_ROI21_multichannel,OIRP-72,Trio,RP-TMA-3,lung tumor,6584,11424,3.3,True,False
+RP-TMA-3_ROI22_multichannel,OIRP-56,Trio,RP-TMA-3,lung tumor,2840,10590,4.13,True,False
+RP-TMA-3_ROI23_multichannel,OIRP-56,Trio,RP-TMA-3,lung tumor,5519,17657,6.76,False,False
+RP-TMA-3_ROI24_multichannel,OIRP-41,Trio,RP-TMA-3,lung tumor border,4462,12194,5.06,False,False
+RP-TMA-3_ROI25_multichannel,OIRP-41,Trio,RP-TMA-3,lung tumor,5939,15409,6.04,False,False
+RP-TMA-3_ROI26_multichannel,OIRP-70,Trio,RP-TMA-3,lung tumor border,2890,7702,3.58,True,False
+RP-TMA-3_ROI27_multichannel,OIRP-70,Trio,RP-TMA-3,lung tumor,6775,17352,10.39,False,False
+RP-TMA-3_ROI29_multichannel,RP-1598,Vehicle,RP-TMA-3,lung tumor border,5374,14825,16.81,False,False
+RP-TMA-3_ROI30_multichannel,OIRP-35,Chemo + PD-1,RP-TMA-3,lung tumor border,1829,7475,12.98,False,False
+RP-TMA-3_ROI31_multichannel,OIRP-49,Trio,RP-TMA-3,lung tumor,5743,12477,7.3,False,False
+RP-TMA-3_ROI32_multichannel,OIRP-41,Trio,RP-TMA-3,lung tumor border,6567,16954,17.53,False,False
+RP-TMA-3_ROI33_multichannel,OIRP-41,Trio,RP-TMA-3,lung tumor,6736,16786,8.6,False,False
+RP-TMA-3_ROI34_multichannel,OIRP-70,Trio,RP-TMA-3,lung tumor border,5951,13730,5.08,False,False
+RP-TMA-3_ROI35_multichannel,OIRP-70,Trio,RP-TMA-3,lung tumor,3653,13561,4.67,True,False
+RP-TMA-3_ROI36_multichannel,OIRP-49,Trio,RP-TMA-3,lung tumor border,3037,7986,3.42,True,False
+RP-TMA-3_ROI37_multichannel,OIRP-49,Trio,RP-TMA-3,lung tumor,1120,3335,9.95,False,False
+RP-TMA-3_ROI38_multichannel,RP-1555,PD-1,RP-TMA-3,lung tumor border,1867,13364,8.94,False,False
+RP-TMA-3_ROI39_multichannel,RP-1555,PD-1,RP-TMA-3,lung tumor border,1291,11617,6.01,False,False
+RP-TMA-3_ROI40_multichannel,RP-1555,PD-1,RP-TMA-3,lung tumor,3616,7529,3.0,True,False
+RP-TMA-3_ROI41_multichannel,RP-1526,PD-1,RP-TMA-3,lung tumor border,2651,9282,7.33,False,False
+RP-TMA-3_ROI42_multichannel,RP-1526,PD-1,RP-TMA-3,lung tumor,6410,14858,10.38,False,False
+RP-TMA-3_ROI43_multichannel,RP-1532,PD-1,RP-TMA-3,lung tumor border,1918,5351,8.1,False,False
+RP-TMA-3_ROI44_multichannel,RP-1532,PD-1,RP-TMA-3,lung tumor,6667,14829,20.9,False,False
+RP-TMA-3_ROI45_multichannel,RP-1598,Vehicle,RP-TMA-3,lung tumor,1903,5528,34.67,False,False
+RP-TMA-3_ROI46_multichannel,OIRP-35,Chemo + PD-1,RP-TMA-3,lung tumor,8765,15725,23.74,False,False
+RP-TMA-3_ROI47_multichannel,RP-1534,PD-1,RP-TMA-3,lung tumor border,2847,8390,4.39,True,False
+RP-TMA-3_ROI48_multichannel,RP-1534,PD-1,RP-TMA-3,lung tumor,8410,15551,14.06,False,False
+RP-TMA-3_ROI49_multichannel,RP-1597,PD-1,RP-TMA-3,lung tumor border,5804,12534,9.58,False,False
+RP-TMA-3_ROI50_multichannel,RP-1597,PD-1,RP-TMA-3,lung tumor,3871,8658,4.92,True,False
+RP-TMA-3_ROI51_multichannel,RP-1594,PD-1,RP-TMA-3,lung tumor border,2424,8532,3.35,True,False
+RP-TMA-3_ROI52_multichannel,RP-1594,PD-1,RP-TMA-3,lung tumor,2614,8879,10.97,False,False
+RP-TMA-3_ROI53_multichannel,RP-1594,PD-1,RP-TMA-3,lung tumor,3248,12512,5.81,False,False
+RP-TMA-3_ROI54_multichannel,RP-1592,PD-1,RP-TMA-3,lung tumor border,6736,17627,12.81,False,False
+RP-TMA-3_ROI55_multichannel,RP-1592,PD-1,RP-TMA-3,lung tumor,3718,6282,9.77,False,False
+RP-TMA-3_ROI56_multichannel,RP-1602,PD-1,RP-TMA-3,lung tumor border,3547,7666,4.19,True,False
+RP-TMA-3_ROI57_multichannel,RP-1602,PD-1,RP-TMA-3,lung tumor,260,783,98.85,False,True
+RP-TMA-3_ROI58_multichannel,RP-1554,PD-1,RP-TMA-3,lung tumor border,2971,6369,24.55,False,False
+RP-TMA-3_ROI59_multichannel,RP-1554,PD-1,RP-TMA-3,lung tumor,9984,16279,15.45,False,False
+RP-TMA-3_ROI60_multichannel,RP-1599,Vehicle,RP-TMA-3,lung tumor border,4704,9070,4.88,True,False
+RP-TMA-3_ROI61_multichannel,OIRP-50,Chemo,RP-TMA-3,lung tumor border,5490,11535,20.34,False,False
+RP-TMA-3_ROI62_multichannel,RP-1559,PD-1,RP-TMA-3,lung tumor,7717,16892,26.61,False,False
+RP-TMA-3_ROI63_multichannel,OIRP-68,Palbociclib,RP-TMA-3,lung tumor border,7466,10397,24.96,False,False
+RP-TMA-3_ROI64_multichannel,OIRP-62,Palbociclib,RP-TMA-3,lung tumor border,3547,6884,14.19,False,False
+RP-TMA-3_ROI65_multichannel,OIRP-62,Palbociclib,RP-TMA-3,lung tumor,9125,14311,11.34,False,False
+RP-TMA-3_ROI66_multichannel,OIRP-44,Palbociclib,RP-TMA-3,lung tumor,3653,5084,14.86,False,False
+RP-TMA-3_ROI67_multichannel,OIRP-44,Palbociclib,RP-TMA-3,lung tumor,5572,11077,19.07,False,False
+RP-TMA-3_ROI68_multichannel,OIRP-31,Palbociclib,RP-TMA-3,lung tumor border,2913,6618,11.2,False,False
+RP-TMA-3_ROI69_multichannel,OIRP-31,Palbociclib,RP-TMA-3,lung tumor,9798,14850,11.02,False,False
+RP-TMA-3_ROI70_multichannel,OIRP-53,Palbociclib,RP-TMA-3,lung tumor border,8046,10694,15.35,False,False
+RP-TMA-3_ROI71_multichannel,OIRP-53,Palbociclib,RP-TMA-3,lung tumor,8940,14232,27.48,False,False
+RP-TMA-3_ROI72_multichannel,OIRP-42,Palbociclib,RP-TMA-3,lung tumor border,2214,3865,22.59,False,False
+RP-TMA-3_ROI73_multichannel,OIRP-42,Palbociclib,RP-TMA-3,lung tumor,9083,14650,17.2,False,False
+RP-TMA-3_ROI74_multichannel,OIRP-47,Palbociclib,RP-TMA-3,lung tumor,5067,13443,7.72,False,False
+RP-TMA-3_ROI75_multichannel,OIRP-53,Palbociclib,RP-TMA-3,lung tumor,4197,7808,11.8,False,False
+RP-TMA-3_ROI76_multichannel,OIRP-68,Palbociclib,RP-TMA-3,lung tumor border,2926,9734,8.32,False,False
+RP-TMA-3_ROI77_multichannel,OIRP-68,Palbociclib,RP-TMA-3,lung tumor,5450,13453,12.62,False,False
+RP-TMA-3_ROI80_multichannel,RP-1570,Vehicle,RP-TMA-3,lung tumor border,1360,4812,7.77,False,False
+RP-TMA-3_ROI82_multichannel,RP-1635,Chemo + PD-1,RP-TMA-3,lung tumor border,4192,9601,4.65,True,False
+RP-TMA-3_ROI83_multichannel,RP-1635,Chemo + PD-1,RP-TMA-3,lung tumor border,3635,14594,5.18,False,False
+RP-TMA-3_ROI85_multichannel,RP-1644,Chemo + PD-1,RP-TMA-3,lung tumor border,5807,12503,3.77,True,False
+RP-TMA-3_ROI86_multichannel,RP-1644,Chemo + PD-1,RP-TMA-3,lung tumor,8961,11771,3.23,True,False
+RP-TMA-3_ROI87_multichannel,OIRP-35,Chemo + PD-1,RP-TMA-3,lung tumor,9818,12492,3.63,True,False
+RP-TMA-3_ROI88_multichannel,OIRP-71,Chemo + PD-1,RP-TMA-3,lung tumor border,3618,10899,3.3,True,False
+RP-TMA-3_ROI89_multichannel,OIRP-71,Chemo + PD-1,RP-TMA-3,lung tumor,8073,13265,3.46,True,False
+RP-TMA-3_ROI91_multichannel,OIRP-54,Chemo + PD-1,RP-TMA-3,lung tumor,7166,12277,3.58,True,False
+RP-TMA-3_ROI92_multichannel,OIRP-69,Chemo + PD-1,RP-TMA-3,lung tumor border,7247,14437,5.09,False,False
+RP-TMA-3_ROI93_multichannel,OIRP-69,Chemo + PD-1,RP-TMA-3,lung tumor,4349,8440,3.54,True,False
+RP-TMA-3_ROI94_multichannel,RP-1640,Chemo + PD-1,RP-TMA-3,lung tumor border,6652,7751,3.26,True,False
+RP-TMA-3_ROI95_multichannel,RP-1640,Chemo + PD-1,RP-TMA-3,lung tumor,1609,6233,6.14,False,False
+RP-TMA-3_ROI96_multichannel,RP-1558,Vehicle,RP-TMA-3,lung tumor,2528,16183,26.32,False,False
+RP-TMA-3_ROI97_multichannel,RP-1598,Vehicle,RP-TMA-3,lung tumor border,6090,11844,24.1,False,False
+RP-TMA-3_ROI98_multichannel,RP-1598,Vehicle,RP-TMA-3,lung tumor,3151,6287,8.08,False,False
+RP-TMA-3_ROI99_multichannel,RP-1599,Vehicle,RP-TMA-3,lung tumor border,1780,4208,12.54,False,False
+RP-TMA-C2_ROI01_multichannel,RP-1643,Chemo + PD-1,RP-TMA-C2,lung tumor border,4566,9832,10.99,False,False
+RP-TMA-C2_ROI02_multichannel,RP-1643,Chemo + PD-1,RP-TMA-C2,lung tumor,6444,15833,14.73,False,False
+RP-TMA-C4_ROI01_multichannel,OIRP-22,Chemo + PD-1,RP-TMA-C4,lung tumor border,3749,9507,4.73,True,False
+RP-TMA-C4_ROI02_multichannel,OIRP-22,Chemo + PD-1,RP-TMA-C4,lung tumor border,5263,14477,5.09,False,False
+RP-TMA-C4_ROI03_multichannel,RP-1646,Chemo + PD-1,RP-TMA-C4,lung tumor border,2841,9309,4.47,True,False
+RP-TMA-C4_ROI04_multichannel,RP-1646,Chemo + PD-1,RP-TMA-C4,lung tumor border,6912,15733,6.22,False,False
+RP-TMA-extravehicle_ROI01_multichannel,RP-1533,Vehicle,RP-TMA-extravehicle,lung tumor,2136,10200,313.14,False,False
+RP-TMA-extravehicle_ROI02_multichannel,RP-1557,Vehicle,RP-TMA-extravehicle,lung tumor border,751,3286,229.79,False,False
+RP-TMA-extravehicle_ROI03_multichannel,RP-1557,Vehicle,RP-TMA-extravehicle,lung tumor,1581,7684,260.33,False,False
+RP-TMA-extravehicle_ROI04_multichannel,RP-1561,Vehicle,RP-TMA-extravehicle,lung tumor border,3287,8334,246.9,False,False
+RP-TMA-extravehicle_ROI05_multichannel,RP-1570,Vehicle,RP-TMA-extravehicle,lung tumor border,3156,7857,274.52,False,False
+RP-TMA-extravehicle_ROI06_multichannel,RP-1570,Vehicle,RP-TMA-extravehicle,lung tumor,1911,7602,293.2,False,False
+RP-TMA-extravehicle_ROI09_multichannel,RP-1635,Chemo + PD-1,RP-TMA-extravehicle,lung tumor,3048,9993,176.0,False,False
+RP-TMA-extravehicle_ROI10_multichannel,RP-1644,Chemo + PD-1,RP-TMA-extravehicle,lung tumor,3461,11477,158.14,False,False

@@ -1,0 +1,5 @@
+level,issue,where
+error,Measured image is not in sections.csv,KP-07_Ki67.svs
+error,Tumour annotation without a name,"KP-02_Ki67.svs · object 86733216-4f00-a373-9d89-1a998b328215"
+warning,"Tumours linked across sections by annotation name only (no verified match)",479 of 578 section tumours
+warning,Tumour not found in a section of its mouse,"KPCic-04/T03 · missing pERK"

@@ -1,0 +1,106 @@
+Image	Object ID	Name	Class	Centroid X µm	Centroid Y µm	Area µm^2	Num cells	Ki-67+ cells %	CD8+ cells %	DNA p99	Tissue
+RP-TMA-3_ROI01_multichannel	RP-TMA-3_ROI01_multichannel	RP-TMA-3 ROI01	Tumor	346.0	224.0	310016	2914	58.20	1.78	4.28	lung tumor
+RP-TMA-3_ROI02_multichannel	RP-TMA-3_ROI02_multichannel	RP-TMA-3 ROI02	Tumor	284.5	169.5	192891	3023	11.25	0.17	5.06	lung tumor
+RP-TMA-3_ROI03_multichannel	RP-TMA-3_ROI03_multichannel	RP-TMA-3 ROI03	Tumor	224.0	416.0	372736	3051	19.01	0.10	6.21	lung tumor border
+RP-TMA-3_ROI04_multichannel	RP-TMA-3_ROI04_multichannel	RP-TMA-3 ROI04	Tumor	333.5	322.0	429548	5883	32.53	0.63	4.11	lung tumor border
+RP-TMA-3_ROI05_multichannel	RP-TMA-3_ROI05_multichannel	RP-TMA-3 ROI05	Tumor	334.0	339.5	453572	2679	24.82	4.11	8.02	lung tumor border
+RP-TMA-3_ROI06_multichannel	RP-TMA-3_ROI06_multichannel	RP-TMA-3 ROI06	Tumor	428.5	237.5	407075	3984	3.41	0.25	5.84	lung tumor border
+RP-TMA-3_ROI07_multichannel	RP-TMA-3_ROI07_multichannel	RP-TMA-3 ROI07	Tumor	416.0	243.5	405184	5669	34.54	6.53	5.63	lung tumor
+RP-TMA-3_ROI08_multichannel	RP-TMA-3_ROI08_multichannel	RP-TMA-3 ROI08	Tumor	475.0	205.0	389500	3383	48.71	7.06	3.91	lung tumor border
+RP-TMA-3_ROI09_multichannel	RP-TMA-3_ROI09_multichannel	RP-TMA-3 ROI09	Tumor	309.5	328.5	406683	6859	32.28	0.10	6.38	lung tumor
+RP-TMA-3_ROI10_multichannel	RP-TMA-3_ROI10_multichannel	RP-TMA-3 ROI10	Tumor	285.5	425.5	485921	5873	31.86	0.54	5.86	lung tumor border
+RP-TMA-3_ROI11_multichannel	RP-TMA-3_ROI11_multichannel	RP-TMA-3 ROI11	Tumor	309.0	326.5	403554	6691	33.39	0.07	6.58	lung tumor
+RP-TMA-3_ROI12_multichannel	RP-TMA-3_ROI12_multichannel	RP-TMA-3 ROI12	Tumor	356.5	293.0	417818	6802	40.39	0.75	7.34	lung tumor
+RP-TMA-3_ROI13_multichannel	RP-TMA-3_ROI13_multichannel	RP-TMA-3 ROI13	Tumor	348.5	297.0	414018	5998	40.35	0.12	5.18	lung tumor
+RP-TMA-3_ROI14_multichannel	RP-TMA-3_ROI14_multichannel	RP-TMA-3 ROI14	Tumor	400.0	318.0	508800	2812	21.76	14.51	3.15	lung tumor border
+RP-TMA-3_ROI15_multichannel	RP-TMA-3_ROI15_multichannel	RP-TMA-3 ROI15	Tumor	356.5	292.5	417105	6947	48.16	0.01	6.16	lung tumor
+RP-TMA-3_ROI18_multichannel	RP-TMA-3_ROI18_multichannel	RP-TMA-3 ROI18	Tumor	316.5	348.5	441201	3861	34.78	3.19	7.29	lung tumor border
+RP-TMA-3_ROI19_multichannel	RP-TMA-3_ROI19_multichannel	RP-TMA-3 ROI19	Tumor	315.0	313.5	395010	6625	30.69	0.12	9.62	lung tumor
+RP-TMA-3_ROI20_multichannel	RP-TMA-3_ROI20_multichannel	RP-TMA-3 ROI20	Tumor	335.0	181.5	243210	2788	18.54	19.19	4.38	lung tumor border
+RP-TMA-3_ROI21_multichannel	RP-TMA-3_ROI21_multichannel	RP-TMA-3 ROI21	Tumor	298.0	483.5	576332	6584	17.39	6.56	3.3	lung tumor
+RP-TMA-3_ROI22_multichannel	RP-TMA-3_ROI22_multichannel	RP-TMA-3 ROI22	Tumor	253.0	265.0	268180	2840	32.39	1.69	4.13	lung tumor
+RP-TMA-3_ROI23_multichannel	RP-TMA-3_ROI23_multichannel	RP-TMA-3 ROI23	Tumor	373.0	209.5	312574	5519	49.77	0.11	6.76	lung tumor
+RP-TMA-3_ROI24_multichannel	RP-TMA-3_ROI24_multichannel	RP-TMA-3 ROI24	Tumor	193.0	474.0	365928	4462	20.46	1.01	5.06	lung tumor border
+RP-TMA-3_ROI25_multichannel	RP-TMA-3_ROI25_multichannel	RP-TMA-3 ROI25	Tumor	334.0	288.5	385436	5939	19.55	0.19	6.04	lung tumor
+RP-TMA-3_ROI26_multichannel	RP-TMA-3_ROI26_multichannel	RP-TMA-3 ROI26	Tumor	376.0	249.5	375248	2890	24.33	8.30	3.58	lung tumor border
+RP-TMA-3_ROI27_multichannel	RP-TMA-3_ROI27_multichannel	RP-TMA-3 ROI27	Tumor	327.0	298.5	390438	6775	26.23	0.04	10.39	lung tumor
+RP-TMA-3_ROI29_multichannel	RP-TMA-3_ROI29_multichannel	RP-TMA-3 ROI29	Tumor	253.5	357.5	362505	5374	18.76	0.09	16.81	lung tumor border
+RP-TMA-3_ROI30_multichannel	RP-TMA-3_ROI30_multichannel	RP-TMA-3 ROI30	Tumor	215.0	284.5	244670	1829	3.66	3.61	12.98	lung tumor border
+RP-TMA-3_ROI31_multichannel	RP-TMA-3_ROI31_multichannel	RP-TMA-3 ROI31	Tumor	464.0	248.0	460288	5743	16.44	1.50	7.3	lung tumor
+RP-TMA-3_ROI32_multichannel	RP-TMA-3_ROI32_multichannel	RP-TMA-3 ROI32	Tumor	344.0	281.5	387344	6567	6.46	0.05	17.53	lung tumor border
+RP-TMA-3_ROI33_multichannel	RP-TMA-3_ROI33_multichannel	RP-TMA-3 ROI33	Tumor	412.0	243.5	401288	6736	24.76	0.09	8.6	lung tumor
+RP-TMA-3_ROI34_multichannel	RP-TMA-3_ROI34_multichannel	RP-TMA-3 ROI34	Tumor	322.5	336.0	433440	5951	10.65	0.03	5.08	lung tumor border
+RP-TMA-3_ROI35_multichannel	RP-TMA-3_ROI35_multichannel	RP-TMA-3 ROI35	Tumor	367.0	183.5	269378	3653	22.23	0.49	4.67	lung tumor
+RP-TMA-3_ROI36_multichannel	RP-TMA-3_ROI36_multichannel	RP-TMA-3 ROI36	Tumor	258.0	368.5	380292	3037	5.50	8.17	3.42	lung tumor border
+RP-TMA-3_ROI37_multichannel	RP-TMA-3_ROI37_multichannel	RP-TMA-3 ROI37	Tumor	342.0	245.5	335844	1120	2.77	0.98	9.95	lung tumor
+RP-TMA-3_ROI38_multichannel	RP-TMA-3_ROI38_multichannel	RP-TMA-3 ROI38	Tumor	254.0	137.5	139700	1867	3.70	0.32	8.94	lung tumor border
+RP-TMA-3_ROI39_multichannel	RP-TMA-3_ROI39_multichannel	RP-TMA-3 ROI39	Tumor	181.0	153.5	111134	1291	31.29	0.15	6.01	lung tumor border
+RP-TMA-3_ROI40_multichannel	RP-TMA-3_ROI40_multichannel	RP-TMA-3 ROI40	Tumor	383.0	313.5	480282	3616	11.78	16.29	3.0	lung tumor
+RP-TMA-3_ROI41_multichannel	RP-TMA-3_ROI41_multichannel	RP-TMA-3 ROI41	Tumor	193.5	369.0	285606	2651	24.56	1.96	7.33	lung tumor border
+RP-TMA-3_ROI42_multichannel	RP-TMA-3_ROI42_multichannel	RP-TMA-3 ROI42	Tumor	336.0	321.0	431424	6410	14.54	0.02	10.38	lung tumor
+RP-TMA-3_ROI43_multichannel	RP-TMA-3_ROI43_multichannel	RP-TMA-3 ROI43	Tumor	226.0	396.5	358436	1918	6.41	1.72	8.1	lung tumor border
+RP-TMA-3_ROI44_multichannel	RP-TMA-3_ROI44_multichannel	RP-TMA-3 ROI44	Tumor	436.5	257.5	449595	6667	2.25	0.03	20.9	lung tumor
+RP-TMA-3_ROI45_multichannel	RP-TMA-3_ROI45_multichannel	RP-TMA-3 ROI45	Tumor	347.0	248.0	344224	1903	0.79	0.05	34.67	lung tumor
+RP-TMA-3_ROI46_multichannel	RP-TMA-3_ROI46_multichannel	RP-TMA-3 ROI46	Tumor	437.5	318.5	557375	8765	1.11	0.02	23.74	lung tumor
+RP-TMA-3_ROI47_multichannel	RP-TMA-3_ROI47_multichannel	RP-TMA-3 ROI47	Tumor	443.0	191.5	339338	2847	3.02	3.93	4.39	lung tumor border
+RP-TMA-3_ROI48_multichannel	RP-TMA-3_ROI48_multichannel	RP-TMA-3 ROI48	Tumor	406.0	333.0	540792	8410	2.02	0.07	14.06	lung tumor
+RP-TMA-3_ROI49_multichannel	RP-TMA-3_ROI49_multichannel	RP-TMA-3 ROI49	Tumor	341.5	339.0	463074	5804	1.81	0.50	9.58	lung tumor border
+RP-TMA-3_ROI50_multichannel	RP-TMA-3_ROI50_multichannel	RP-TMA-3 ROI50	Tumor	324.0	345.0	447120	3871	10.51	5.81	4.92	lung tumor
+RP-TMA-3_ROI51_multichannel	RP-TMA-3_ROI51_multichannel	RP-TMA-3 ROI51	Tumor	255.5	278.0	284116	2424	8.66	8.79	3.35	lung tumor border
+RP-TMA-3_ROI52_multichannel	RP-TMA-3_ROI52_multichannel	RP-TMA-3 ROI52	Tumor	256.0	287.5	294400	2614	11.55	0.46	10.97	lung tumor
+RP-TMA-3_ROI53_multichannel	RP-TMA-3_ROI53_multichannel	RP-TMA-3 ROI53	Tumor	255.5	254.0	259588	3248	2.49	0.18	5.81	lung tumor
+RP-TMA-3_ROI54_multichannel	RP-TMA-3_ROI54_multichannel	RP-TMA-3 ROI54	Tumor	386.0	247.5	382140	6736	10.97	0.00	12.81	lung tumor border
+RP-TMA-3_ROI55_multichannel	RP-TMA-3_ROI55_multichannel	RP-TMA-3 ROI55	Tumor	306.0	483.5	591804	3718	16.03	0.11	9.77	lung tumor
+RP-TMA-3_ROI56_multichannel	RP-TMA-3_ROI56_multichannel	RP-TMA-3 ROI56	Tumor	291.0	397.5	462690	3547	3.78	3.04	4.19	lung tumor border
+RP-TMA-3_ROI57_multichannel	RP-TMA-3_ROI57_multichannel	RP-TMA-3 ROI57	Tumor	278.0	298.5	331932	260	0.00	0.00	98.85	lung tumor
+RP-TMA-3_ROI58_multichannel	RP-TMA-3_ROI58_multichannel	RP-TMA-3 ROI58	Tumor	250.0	466.5	466500	2971	0.27	0.07	24.55	lung tumor border
+RP-TMA-3_ROI59_multichannel	RP-TMA-3_ROI59_multichannel	RP-TMA-3 ROI59	Tumor	410.5	373.5	613287	9984	10.48	0.01	15.45	lung tumor
+RP-TMA-3_ROI60_multichannel	RP-TMA-3_ROI60_multichannel	RP-TMA-3 ROI60	Tumor	409.0	317.0	518612	4704	9.99	4.72	4.88	lung tumor border
+RP-TMA-3_ROI61_multichannel	RP-TMA-3_ROI61_multichannel	RP-TMA-3 ROI61	Tumor	411.0	289.5	475938	5490	0.00	0.00	20.34	lung tumor border
+RP-TMA-3_ROI62_multichannel	RP-TMA-3_ROI62_multichannel	RP-TMA-3 ROI62	Tumor	362.0	315.5	456844	7717	0.08	0.00	26.61	lung tumor
+RP-TMA-3_ROI63_multichannel	RP-TMA-3_ROI63_multichannel	RP-TMA-3 ROI63	Tumor	389.0	461.5	718094	7466	0.00	0.00	24.96	lung tumor border
+RP-TMA-3_ROI64_multichannel	RP-TMA-3_ROI64_multichannel	RP-TMA-3 ROI64	Tumor	478.0	269.5	515284	3547	1.86	0.73	14.19	lung tumor border
+RP-TMA-3_ROI65_multichannel	RP-TMA-3_ROI65_multichannel	RP-TMA-3 ROI65	Tumor	553.5	288.0	637632	9125	1.55	0.33	11.34	lung tumor
+RP-TMA-3_ROI66_multichannel	RP-TMA-3_ROI66_multichannel	RP-TMA-3 ROI66	Tumor	320.5	560.5	718561	3653	3.42	0.60	14.86	lung tumor
+RP-TMA-3_ROI67_multichannel	RP-TMA-3_ROI67_multichannel	RP-TMA-3 ROI67	Tumor	277.0	454.0	503032	5572	1.04	0.02	19.07	lung tumor
+RP-TMA-3_ROI68_multichannel	RP-TMA-3_ROI68_multichannel	RP-TMA-3 ROI68	Tumor	359.0	306.5	440134	2913	0.17	1.37	11.2	lung tumor border
+RP-TMA-3_ROI69_multichannel	RP-TMA-3_ROI69_multichannel	RP-TMA-3 ROI69	Tumor	416.0	396.5	659776	9798	2.92	0.02	11.02	lung tumor
+RP-TMA-3_ROI70_multichannel	RP-TMA-3_ROI70_multichannel	RP-TMA-3 ROI70	Tumor	546.0	344.5	752388	8046	1.22	0.39	15.35	lung tumor border
+RP-TMA-3_ROI71_multichannel	RP-TMA-3_ROI71_multichannel	RP-TMA-3 ROI71	Tumor	443.0	354.5	628174	8940	0.11	0.02	27.48	lung tumor
+RP-TMA-3_ROI72_multichannel	RP-TMA-3_ROI72_multichannel	RP-TMA-3 ROI72	Tumor	354.5	404.0	572872	2214	0.00	0.05	22.59	lung tumor border
+RP-TMA-3_ROI73_multichannel	RP-TMA-3_ROI73_multichannel	RP-TMA-3 ROI73	Tumor	415.0	373.5	620010	9083	0.33	0.01	17.2	lung tumor
+RP-TMA-3_ROI74_multichannel	RP-TMA-3_ROI74_multichannel	RP-TMA-3 ROI74	Tumor	411.5	229.0	376934	5067	3.95	0.16	7.72	lung tumor
+RP-TMA-3_ROI75_multichannel	RP-TMA-3_ROI75_multichannel	RP-TMA-3 ROI75	Tumor	575.5	233.5	537517	4197	0.21	0.26	11.8	lung tumor
+RP-TMA-3_ROI76_multichannel	RP-TMA-3_ROI76_multichannel	RP-TMA-3 ROI76	Tumor	427.0	176.0	300608	2926	0.03	1.57	8.32	lung tumor border
+RP-TMA-3_ROI77_multichannel	RP-TMA-3_ROI77_multichannel	RP-TMA-3 ROI77	Tumor	480.0	211.0	405120	5450	0.11	0.09	12.62	lung tumor
+RP-TMA-3_ROI80_multichannel	RP-TMA-3_ROI80_multichannel	RP-TMA-3 ROI80	Tumor	433.5	163.0	282642	1360	3.53	0.74	7.77	lung tumor border
+RP-TMA-3_ROI82_multichannel	RP-TMA-3_ROI82_multichannel	RP-TMA-3 ROI82	Tumor	383.0	285.0	436620	4192	38.36	1.17	4.65	lung tumor border
+RP-TMA-3_ROI83_multichannel	RP-TMA-3_ROI83_multichannel	RP-TMA-3 ROI83	Tumor	337.5	184.5	249075	3635	38.38	0.17	5.18	lung tumor border
+RP-TMA-3_ROI85_multichannel	RP-TMA-3_ROI85_multichannel	RP-TMA-3 ROI85	Tumor	298.5	389.0	464466	5807	55.45	2.00	3.77	lung tumor border
+RP-TMA-3_ROI86_multichannel	RP-TMA-3_ROI86_multichannel	RP-TMA-3 ROI86	Tumor	435.5	437.0	761254	8961	29.83	0.88	3.23	lung tumor
+RP-TMA-3_ROI87_multichannel	RP-TMA-3_ROI87_multichannel	RP-TMA-3 ROI87	Tumor	423.0	464.5	785934	9818	59.90	1.87	3.63	lung tumor
+RP-TMA-3_ROI88_multichannel	RP-TMA-3_ROI88_multichannel	RP-TMA-3 ROI88	Tumor	364.0	228.0	331968	3618	29.71	0.80	3.3	lung tumor border
+RP-TMA-3_ROI89_multichannel	RP-TMA-3_ROI89_multichannel	RP-TMA-3 ROI89	Tumor	414.0	367.5	608580	8073	25.86	0.55	3.46	lung tumor
+RP-TMA-3_ROI91_multichannel	RP-TMA-3_ROI91_multichannel	RP-TMA-3 ROI91	Tumor	402.0	363.0	583704	7166	47.75	1.37	3.58	lung tumor
+RP-TMA-3_ROI92_multichannel	RP-TMA-3_ROI92_multichannel	RP-TMA-3 ROI92	Tumor	378.0	332.0	501984	7247	59.18	0.84	5.09	lung tumor border
+RP-TMA-3_ROI93_multichannel	RP-TMA-3_ROI93_multichannel	RP-TMA-3 ROI93	Tumor	388.0	332.0	515264	4349	70.75	5.01	3.54	lung tumor
+RP-TMA-3_ROI94_multichannel	RP-TMA-3_ROI94_multichannel	RP-TMA-3 ROI94	Tumor	424.0	506.0	858176	6652	44.84	4.27	3.26	lung tumor border
+RP-TMA-3_ROI95_multichannel	RP-TMA-3_ROI95_multichannel	RP-TMA-3 ROI95	Tumor	219.5	294.0	258132	1609	16.35	3.29	6.14	lung tumor
+RP-TMA-3_ROI96_multichannel	RP-TMA-3_ROI96_multichannel	RP-TMA-3 ROI96	Tumor	317.5	123.0	156210	2528	3.32	0.08	26.32	lung tumor
+RP-TMA-3_ROI97_multichannel	RP-TMA-3_ROI97_multichannel	RP-TMA-3 ROI97	Tumor	261.0	492.5	514170	6090	7.44	0.00	24.1	lung tumor border
+RP-TMA-3_ROI98_multichannel	RP-TMA-3_ROI98_multichannel	RP-TMA-3 ROI98	Tumor	411.5	304.5	501207	3151	7.81	5.81	8.08	lung tumor
+RP-TMA-3_ROI99_multichannel	RP-TMA-3_ROI99_multichannel	RP-TMA-3 ROI99	Tumor	368.5	287.0	423038	1780	4.10	0.62	12.54	lung tumor border
+RP-TMA-C2_ROI01_multichannel	RP-TMA-C2_ROI01_multichannel	RP-TMA-C2 ROI01	Tumor	493.0	235.5	464406	4566	54.27	1.88	10.99	lung tumor border
+RP-TMA-C2_ROI02_multichannel	RP-TMA-C2_ROI02_multichannel	RP-TMA-C2 ROI02	Tumor	500.0	203.5	407000	6444	44.44	0.33	14.73	lung tumor
+RP-TMA-C4_ROI01_multichannel	RP-TMA-C4_ROI01_multichannel	RP-TMA-C4 ROI01	Tumor	235.0	419.5	394330	3749	42.09	16.06	4.73	lung tumor border
+RP-TMA-C4_ROI02_multichannel	RP-TMA-C4_ROI02_multichannel	RP-TMA-C4 ROI02	Tumor	219.0	415.0	363540	5263	47.27	0.99	5.09	lung tumor border
+RP-TMA-C4_ROI03_multichannel	RP-TMA-C4_ROI03_multichannel	RP-TMA-C4 ROI03	Tumor	374.0	204.0	305184	2841	56.14	2.60	4.47	lung tumor border
+RP-TMA-C4_ROI04_multichannel	RP-TMA-C4_ROI04_multichannel	RP-TMA-C4 ROI04	Tumor	420.0	261.5	439320	6912	70.33	1.40	6.22	lung tumor border
+RP-TMA-extravehicle_ROI01_multichannel	RP-TMA-extravehicle_ROI01_multichannel	RP-TMA-extravehicle ROI01	Tumor	243.5	215.0	209410	2136	0.00	0.00	313.14	lung tumor
+RP-TMA-extravehicle_ROI02_multichannel	RP-TMA-extravehicle_ROI02_multichannel	RP-TMA-extravehicle ROI02	Tumor	221.0	258.5	228514	751	0.00	0.00	229.79	lung tumor border
+RP-TMA-extravehicle_ROI03_multichannel	RP-TMA-extravehicle_ROI03_multichannel	RP-TMA-extravehicle ROI03	Tumor	334.0	154.0	205744	1581	0.00	0.00	260.33	lung tumor
+RP-TMA-extravehicle_ROI04_multichannel	RP-TMA-extravehicle_ROI04_multichannel	RP-TMA-extravehicle ROI04	Tumor	266.5	370.0	394420	3287	0.09	0.00	246.9	lung tumor border
+RP-TMA-extravehicle_ROI05_multichannel	RP-TMA-extravehicle_ROI05_multichannel	RP-TMA-extravehicle ROI05	Tumor	398.5	252.0	401688	3156	0.00	0.00	274.52	lung tumor border
+RP-TMA-extravehicle_ROI06_multichannel	RP-TMA-extravehicle_ROI06_multichannel	RP-TMA-extravehicle ROI06	Tumor	256.0	245.5	251392	1911	0.00	0.00	293.2	lung tumor
+RP-TMA-extravehicle_ROI09_multichannel	RP-TMA-extravehicle_ROI09_multichannel	RP-TMA-extravehicle ROI09	Tumor	305.0	250.0	305000	3048	0.00	0.00	176.0	lung tumor
+RP-TMA-extravehicle_ROI10_multichannel	RP-TMA-extravehicle_ROI10_multichannel	RP-TMA-extravehicle ROI10	Tumor	304.0	248.0	301568	3461	0.03	0.00	158.14	lung tumor

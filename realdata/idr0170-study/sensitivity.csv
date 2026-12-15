@@ -1,0 +1,43 @@
+variant,group,mice,Ki-67+ % (mouse mean),CD8+ % (mouse mean)
+Primary,Vehicle,7,2.90,0.64
+Primary,Chemo,8,29.31,1.62
+Primary,PD-1,10,7.66,1.74
+Primary,Chemo + PD-1,10,39.25,2.50
+Primary,Palbociclib,7,1.45,0.36
+Primary,Trio,6,23.11,3.59
+Thresholds x0.5,Vehicle,7,13.03,2.08
+Thresholds x0.5,Chemo,8,47.71,4.30
+Thresholds x0.5,PD-1,10,21.47,4.64
+Thresholds x0.5,Chemo + PD-1,10,56.79,7.53
+Thresholds x0.5,Palbociclib,7,7.51,1.04
+Thresholds x0.5,Trio,6,45.67,7.42
+Thresholds x2,Vehicle,7,0.37,0.17
+Thresholds x2,Chemo,8,12.09,0.78
+Thresholds x2,PD-1,10,1.37,0.61
+Thresholds x2,Chemo + PD-1,10,20.63,1.00
+Thresholds x2,Palbociclib,7,0.11,0.11
+Thresholds x2,Trio,6,6.81,1.81
+Weak-DNA images removed,Vehicle,7,2.48,0.35
+Weak-DNA images removed,Chemo,8,25.01,0.60
+Weak-DNA images removed,PD-1,10,7.12,0.31
+Weak-DNA images removed,Chemo + PD-1,9,32.10,1.52
+Weak-DNA images removed,Palbociclib,7,1.45,0.36
+Weak-DNA images removed,Trio,5,25.67,0.67
+Low-cell-density images removed,Vehicle,7,2.90,0.64
+Low-cell-density images removed,Chemo,8,29.31,1.62
+Low-cell-density images removed,PD-1,10,7.85,1.89
+Low-cell-density images removed,Chemo + PD-1,10,39.25,2.50
+Low-cell-density images removed,Palbociclib,7,1.45,0.36
+Low-cell-density images removed,Trio,6,23.11,3.59
+Tumour regions only (no border),Vehicle,5,1.52,0.60
+Tumour regions only (no border),Chemo,6,37.18,1.42
+Tumour regions only (no border),PD-1,10,7.47,2.27
+Tumour regions only (no border),Chemo + PD-1,8,31.32,1.49
+Tumour regions only (no border),Palbociclib,7,1.61,0.15
+Tumour regions only (no border),Trio,6,24.19,1.54
+TMA RP-TMA-3 only,Vehicle,4,5.65,1.24
+TMA RP-TMA-3 only,Chemo,8,29.31,1.62
+TMA RP-TMA-3 only,PD-1,10,7.66,1.74
+TMA RP-TMA-3 only,Chemo + PD-1,7,37.46,2.01
+TMA RP-TMA-3 only,Palbociclib,7,1.45,0.36
+TMA RP-TMA-3 only,Trio,6,23.11,3.59

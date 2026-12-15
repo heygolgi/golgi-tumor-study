@@ -1,0 +1,5 @@
+outcome,level,reference,group,n_ref,n_group,mean_ref,mean_group,diff_mean,ci95_low,ci95_high,hedges_g,mann_whitney_p
+Tumours per mouse,mouse,KP,KPCic,6,6,16.5,15.6667,-0.8333,-4.1667,2.3333,-0.2447,0.7475
+"Tumour burden (total tumour area)",mouse,KP,KPCic,6,6,0.9787,0.7111,-0.2677,-0.5148,-0.0095,-1.0225,0.0656
+"Ki-67 (mean of the mouse's tumours)",mouse,KP,KPCic,6,6,18.2463,18.462,0.2157,-3.3502,3.839,0.0572,0.9362
+"pERK (mean of the mouse's tumours)",mouse,KP,KPCic,6,6,75.2987,52.3654,-22.9333,-26.129,-19.6561,-6.7443,0.0051

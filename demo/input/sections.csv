@@ -1,0 +1,37 @@
+image,mouse,block,section,marker,value_column,unit
+KP-01_HE.svs,KP-01,B1,S01,H&E,,
+KP-01_Ki67.svs,KP-01,B1,S02,Ki-67,Positive %,%
+KP-01_pERK.svs,KP-01,B1,S03,pERK,pERK: Positive %,%
+KP-02_HE.svs,KP-02,B1,S01,H&E,,
+KP-02_Ki67.svs,KP-02,B1,S02,Ki-67,Positive %,%
+KP-02_pERK.svs,KP-02,B1,S03,pERK,pERK: Positive %,%
+KP-03_HE.svs,KP-03,B1,S01,H&E,,
+KP-03_Ki67.svs,KP-03,B1,S02,Ki-67,Positive %,%
+KP-03_pERK.svs,KP-03,B1,S03,pERK,pERK: Positive %,%
+KP-04_HE.svs,KP-04,B1,S01,H&E,,
+KP-04_Ki67.svs,KP-04,B1,S02,Ki-67,Positive %,%
+KP-04_pERK.svs,KP-04,B1,S03,pERK,pERK: Positive %,%
+KP-05_HE.svs,KP-05,B1,S01,H&E,,
+KP-05_Ki67.svs,KP-05,B1,S02,Ki-67,Positive %,%
+KP-05_pERK.svs,KP-05,B1,S03,pERK,pERK: Positive %,%
+KP-06_HE.svs,KP-06,B1,S01,H&E,,
+KP-06_Ki67.svs,KP-06,B1,S02,Ki-67,Positive %,%
+KP-06_pERK.svs,KP-06,B1,S03,pERK,pERK: Positive %,%
+KPCic-01_HE.svs,KPCic-01,B1,S01,H&E,,
+KPCic-01_Ki67.svs,KPCic-01,B1,S02,Ki-67,Positive %,%
+KPCic-01_pERK.svs,KPCic-01,B1,S03,pERK,pERK: Positive %,%
+KPCic-02_HE.svs,KPCic-02,B1,S01,H&E,,
+KPCic-02_Ki67.svs,KPCic-02,B1,S02,Ki-67,Positive %,%
+KPCic-02_pERK.svs,KPCic-02,B1,S03,pERK,pERK: Positive %,%
+KPCic-03_HE.svs,KPCic-03,B1,S01,H&E,,
+KPCic-03_Ki67.svs,KPCic-03,B1,S02,Ki-67,Positive %,%
+KPCic-03_pERK.svs,KPCic-03,B1,S03,pERK,pERK: Positive %,%
+KPCic-04_HE.svs,KPCic-04,B1,S01,H&E,,
+KPCic-04_Ki67.svs,KPCic-04,B1,S02,Ki-67,Positive %,%
+KPCic-04_pERK.svs,KPCic-04,B1,S03,pERK,pERK: Positive %,%
+KPCic-05_HE.svs,KPCic-05,B1,S01,H&E,,
+KPCic-05_Ki67.svs,KPCic-05,B1,S02,Ki-67,Positive %,%
+KPCic-05_pERK.svs,KPCic-05,B1,S03,pERK,pERK: Positive %,%
+KPCic-06_HE.svs,KPCic-06,B1,S01,H&E,,
+KPCic-06_Ki67.svs,KPCic-06,B1,S02,Ki-67,Positive %,%
+KPCic-06_pERK.svs,KPCic-06,B1,S03,pERK,pERK: Positive %,%

@@ -1,0 +1,13 @@
+mouse,group,genotype,treatment,timepoint
+KP-01,KP,Kras G12D; Trp53 fl/fl,AdCre,16 weeks
+KP-02,KP,Kras G12D; Trp53 fl/fl,AdCre,16 weeks
+KP-03,KP,Kras G12D; Trp53 fl/fl,AdCre,16 weeks
+KP-04,KP,Kras G12D; Trp53 fl/fl,AdCre,16 weeks
+KP-05,KP,Kras G12D; Trp53 fl/fl,AdCre,16 weeks
+KP-06,KP,Kras G12D; Trp53 fl/fl,AdCre,16 weeks
+KPCic-01,KPCic,Kras G12D; Trp53 fl/fl; Cic fl/fl,AdCre,16 weeks
+KPCic-02,KPCic,Kras G12D; Trp53 fl/fl; Cic fl/fl,AdCre,16 weeks
+KPCic-03,KPCic,Kras G12D; Trp53 fl/fl; Cic fl/fl,AdCre,16 weeks
+KPCic-04,KPCic,Kras G12D; Trp53 fl/fl; Cic fl/fl,AdCre,16 weeks
+KPCic-05,KPCic,Kras G12D; Trp53 fl/fl; Cic fl/fl,AdCre,16 weeks
+KPCic-06,KPCic,Kras G12D; Trp53 fl/fl; Cic fl/fl,AdCre,16 weeks

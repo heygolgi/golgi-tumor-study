@@ -1,0 +1,49 @@
+mouse,group,genotype,treatment,timepoint,tumours,total_area_mm2,Ki-67 mean,CD8 mean
+RP-1533,Vehicle,"RP (SCLC)",Vehicle,53 days from tumour detection to end,1,0.2094,0,0
+RP-1557,Vehicle,"RP (SCLC)",Vehicle,42 days from tumour detection to end,2,0.4343,0,0
+RP-1558,Vehicle,"RP (SCLC)",Vehicle,76 days from tumour detection to end,1,0.1562,3.32,0.08
+RP-1561,Vehicle,"RP (SCLC)",Vehicle,53 days from tumour detection to end,1,0.3944,0.09,0
+RP-1570,Vehicle,"RP (SCLC)",Vehicle,77 days from tumour detection to end,3,0.9357,1.1767,0.2467
+RP-1598,Vehicle,"RP (SCLC)",Vehicle,,4,1.7221,8.7,1.4875
+RP-1599,Vehicle,"RP (SCLC)",Vehicle,35 days from tumour detection to end,2,0.9417,7.045,2.67
+OIRP-48,Chemo,"RP (SCLC)",Chemo,41 days from tumour detection to end,2,0.5029,34.725,0.975
+OIRP-50,Chemo,"RP (SCLC)",Chemo,70 days from tumour detection to end,1,0.4759,0,0
+RP-1566,Chemo,"RP (SCLC)",Chemo,28 days from tumour detection to end,1,0.4178,40.39,0.75
+RP-1572,Chemo,"RP (SCLC)",Chemo,108 days from tumour detection to end,2,0.8123,18.975,3.39
+RP-1601,Chemo,"RP (SCLC)",Chemo,71 days from tumour detection to end,2,0.8023,25.77,0.365
+RP-1634,Chemo,"RP (SCLC)",Chemo,75 days from tumour detection to end,2,0.7962,40.495,3.58
+RP-1637,Chemo,"RP (SCLC)",Chemo,75 days from tumour detection to end,4,1.8154,33.7925,3.7825
+RP-1639,Chemo,"RP (SCLC)",Chemo,78 days from tumour detection to end,1,0.414,40.35,0.12
+RP-1526,PD-1,"RP (SCLC)",PD-1,42 days from tumour detection to end,2,0.717,19.55,0.99
+RP-1532,PD-1,"RP (SCLC)",PD-1,40 days from tumour detection to end,2,0.808,4.33,0.875
+RP-1534,PD-1,"RP (SCLC)",PD-1,55 days from tumour detection to end,2,0.8801,2.52,2
+RP-1554,PD-1,"RP (SCLC)",PD-1,,2,1.0798,5.375,0.04
+RP-1555,PD-1,"RP (SCLC)",PD-1,30 days from tumour detection to end,3,0.7311,15.59,5.5867
+RP-1559,PD-1,"RP (SCLC)",PD-1,,1,0.4568,0.08,0
+RP-1592,PD-1,"RP (SCLC)",PD-1,55 days from tumour detection to end,2,0.9739,13.5,0.055
+RP-1594,PD-1,"RP (SCLC)",PD-1,44 days from tumour detection to end,3,0.8381,7.5667,3.1433
+RP-1597,PD-1,"RP (SCLC)",PD-1,32 days from tumour detection to end,2,0.9102,6.16,3.155
+RP-1602,PD-1,"RP (SCLC)",PD-1,59 days from tumour detection to end,2,0.7946,1.89,1.52
+OIRP-22,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",90 days from tumour detection to end,2,0.7579,44.68,8.525
+OIRP-35,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",84 days from tumour detection to end,3,1.588,21.5567,1.8333
+OIRP-54,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",84 days from tumour detection to end,2,1.0373,36.285,2.74
+OIRP-69,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",59 days from tumour detection to end,2,1.0172,64.965,2.925
+OIRP-71,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",68 days from tumour detection to end,2,0.9405,27.785,0.675
+RP-1635,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",79 days from tumour detection to end,3,0.9907,25.58,0.4467
+RP-1640,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",,2,1.1163,30.595,3.78
+RP-1643,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",79 days from tumour detection to end,2,0.8714,49.355,1.105
+RP-1644,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",60 days from tumour detection to end,3,1.5273,28.4367,0.96
+RP-1646,"Chemo + PD-1","RP (SCLC)","Chemo + PD-1",90 days from tumour detection to end,2,0.7445,63.235,2
+OIRP-31,Palbociclib,"RP (SCLC)",Palbociclib,36 days from tumour detection to end,2,1.0999,1.545,0.695
+OIRP-42,Palbociclib,"RP (SCLC)",Palbociclib,49 days from tumour detection to end,2,1.1929,0.165,0.03
+OIRP-44,Palbociclib,"RP (SCLC)",Palbociclib,49 days from tumour detection to end,2,1.2216,2.23,0.31
+OIRP-47,Palbociclib,"RP (SCLC)",Palbociclib,37 days from tumour detection to end,1,0.3769,3.95,0.16
+OIRP-53,Palbociclib,"RP (SCLC)",Palbociclib,49 days from tumour detection to end,3,1.9181,0.5133,0.2233
+OIRP-62,Palbociclib,"RP (SCLC)",Palbociclib,71 days from tumour detection to end,2,1.1529,1.705,0.53
+OIRP-68,Palbociclib,"RP (SCLC)",Palbociclib,,3,1.4238,0.0467,0.5533
+OIRP-41,Trio,"RP (SCLC)",Trio,49 days from tumour detection to end,4,1.54,17.8075,0.335
+OIRP-49,Trio,"RP (SCLC)",Trio,66 days from tumour detection to end,3,1.1764,8.2367,3.55
+OIRP-56,Trio,"RP (SCLC)",Trio,66 days from tumour detection to end,2,0.5808,41.08,0.9
+OIRP-70,Trio,"RP (SCLC)",Trio,71 days from tumour detection to end,4,1.4685,20.86,2.215
+OIRP-72,Trio,"RP (SCLC)",Trio,114 days from tumour detection to end,2,0.8195,17.965,12.875
+RP-1642,Trio,"RP (SCLC)",Trio,45 days from tumour detection to end,2,0.8362,32.735,1.655

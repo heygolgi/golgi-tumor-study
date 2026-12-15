@@ -1,0 +1,49 @@
+mouse,group,genotype,treatment,timepoint
+RP-1533,Vehicle,RP (SCLC),Vehicle,53 days from tumour detection to end
+RP-1557,Vehicle,RP (SCLC),Vehicle,42 days from tumour detection to end
+RP-1558,Vehicle,RP (SCLC),Vehicle,76 days from tumour detection to end
+RP-1561,Vehicle,RP (SCLC),Vehicle,53 days from tumour detection to end
+RP-1570,Vehicle,RP (SCLC),Vehicle,77 days from tumour detection to end
+RP-1598,Vehicle,RP (SCLC),Vehicle,
+RP-1599,Vehicle,RP (SCLC),Vehicle,35 days from tumour detection to end
+OIRP-48,Chemo,RP (SCLC),Chemo,41 days from tumour detection to end
+OIRP-50,Chemo,RP (SCLC),Chemo,70 days from tumour detection to end
+RP-1566,Chemo,RP (SCLC),Chemo,28 days from tumour detection to end
+RP-1572,Chemo,RP (SCLC),Chemo,108 days from tumour detection to end
+RP-1601,Chemo,RP (SCLC),Chemo,71 days from tumour detection to end
+RP-1634,Chemo,RP (SCLC),Chemo,75 days from tumour detection to end
+RP-1637,Chemo,RP (SCLC),Chemo,75 days from tumour detection to end
+RP-1639,Chemo,RP (SCLC),Chemo,78 days from tumour detection to end
+RP-1526,PD-1,RP (SCLC),PD-1,42 days from tumour detection to end
+RP-1532,PD-1,RP (SCLC),PD-1,40 days from tumour detection to end
+RP-1534,PD-1,RP (SCLC),PD-1,55 days from tumour detection to end
+RP-1554,PD-1,RP (SCLC),PD-1,
+RP-1555,PD-1,RP (SCLC),PD-1,30 days from tumour detection to end
+RP-1559,PD-1,RP (SCLC),PD-1,
+RP-1592,PD-1,RP (SCLC),PD-1,55 days from tumour detection to end
+RP-1594,PD-1,RP (SCLC),PD-1,44 days from tumour detection to end
+RP-1597,PD-1,RP (SCLC),PD-1,32 days from tumour detection to end
+RP-1602,PD-1,RP (SCLC),PD-1,59 days from tumour detection to end
+OIRP-22,Chemo + PD-1,RP (SCLC),Chemo + PD-1,90 days from tumour detection to end
+OIRP-35,Chemo + PD-1,RP (SCLC),Chemo + PD-1,84 days from tumour detection to end
+OIRP-54,Chemo + PD-1,RP (SCLC),Chemo + PD-1,84 days from tumour detection to end
+OIRP-69,Chemo + PD-1,RP (SCLC),Chemo + PD-1,59 days from tumour detection to end
+OIRP-71,Chemo + PD-1,RP (SCLC),Chemo + PD-1,68 days from tumour detection to end
+RP-1635,Chemo + PD-1,RP (SCLC),Chemo + PD-1,79 days from tumour detection to end
+RP-1640,Chemo + PD-1,RP (SCLC),Chemo + PD-1,
+RP-1643,Chemo + PD-1,RP (SCLC),Chemo + PD-1,79 days from tumour detection to end
+RP-1644,Chemo + PD-1,RP (SCLC),Chemo + PD-1,60 days from tumour detection to end
+RP-1646,Chemo + PD-1,RP (SCLC),Chemo + PD-1,90 days from tumour detection to end
+OIRP-31,Palbociclib,RP (SCLC),Palbociclib,36 days from tumour detection to end
+OIRP-42,Palbociclib,RP (SCLC),Palbociclib,49 days from tumour detection to end
+OIRP-44,Palbociclib,RP (SCLC),Palbociclib,49 days from tumour detection to end
+OIRP-47,Palbociclib,RP (SCLC),Palbociclib,37 days from tumour detection to end
+OIRP-53,Palbociclib,RP (SCLC),Palbociclib,49 days from tumour detection to end
+OIRP-62,Palbociclib,RP (SCLC),Palbociclib,71 days from tumour detection to end
+OIRP-68,Palbociclib,RP (SCLC),Palbociclib,
+OIRP-41,Trio,RP (SCLC),Trio,49 days from tumour detection to end
+OIRP-49,Trio,RP (SCLC),Trio,66 days from tumour detection to end
+OIRP-56,Trio,RP (SCLC),Trio,66 days from tumour detection to end
+OIRP-70,Trio,RP (SCLC),Trio,71 days from tumour detection to end
+OIRP-72,Trio,RP (SCLC),Trio,114 days from tumour detection to end
+RP-1642,Trio,RP (SCLC),Trio,45 days from tumour detection to end
